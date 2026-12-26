@@ -1,0 +1,21 @@
+.DS_Store
+.omc/
+.claude/
+
+# Файлы игры и сборки в репозиторий не кладём
+*.apk
+*.aab
+*.app/
+*.app
+*.dmg
+*.pkg
+*.zip
+*.tpz
+*.pck
+*.sparsepck
+*.part*
+assets/
+build/
+dist/
+downloads/
+OVERCHESS-mac/
